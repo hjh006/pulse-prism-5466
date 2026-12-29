@@ -1,3 +1,13 @@
+# Pulse-Prism V2 · 最新交付版本（#5466）
+
+**请以 [V2 正式发布及完整下载](https://github.com/hjh006/pulse-prism-5466/releases/tag/v2.0.0) 为准。** 20 个独立资产已逐一与本地核对字节数及 SHA256；完整 336 帧与 397 个包内文件校验通过。
+
+详细提取方法、变更和核验边界见 [V2-DELIVERY.md](V2-DELIVERY.md)。
+
+以下为原 V1 说明，根目录原工程、帧及旧 SHA256SUMS 保留为历史；核验 V1 请使用 [原始固定提交](https://github.com/hjh006/pulse-prism-5466/tree/7679aa036d0305d64b593495163026a5f4045e44)。
+
+---
+
 # 运动手表 · Pulse-Prism
 
 先看 `07_output/Sound.mp4` 或无音轨的 `07_output/Silent.mp4`。两版复用同一条 H.264 视频流，时长 14.000 秒，1280 × 720，24 fps。音效是原创非音乐设计，不表示实物声音。
