@@ -1,0 +1,58 @@
+{
+  "order": "5466",
+  "version": "V2",
+  "release": "https://github.com/hjh006/pulse-prism-5466/releases/tag/v2.0.0",
+  "release_tag_commit": "a8154b4ca5c0d1bbdb5545bbc33d41c33149f01d",
+  "suite_sha256": "7ff761e9bd141f6adcc5cf1801fb02c19f719c50419df0af3332e38a5e7d13e2",
+  "scope": "仅依实际约定的商业广告用途及可授予权利。保留原 RIGHTS.md 的所有边界。此索引不代签或扩大许可。",
+  "files": {
+    "project": {
+      "path": "01_project/Pulse-Prism.blend",
+      "sha256": "278714e312493e6e2a6b63b8f405b6baae70ef726afa9903908b8e891969b723"
+    },
+    "terms": {
+      "path": "RIGHTS.md",
+      "sha256": "32a21dad68fe3ced861604677223a1f4b3b2f64c7ea0881ea5c8649732693a5d"
+    },
+    "inventory": {
+      "path": "RightsFiles.csv",
+      "sha256": "de00eddc46b9c6b25420af30d305f71c59c7f0105229cfe98933a04b5d350858"
+    },
+    "source_and_tools": {
+      "path": "BOM.csv",
+      "sha256": "3e3dee140961da969a2e73270dd59bce6a2535495a230c2b9ed640f388f1b161"
+    },
+    "observational_references": {
+      "path": "reference-to-model.md",
+      "sha256": "135c76a32433992889c93d14fbb7f6eef1f62f168a07e4a11a1ed8b9406c37c0"
+    },
+    "release_manifest": {
+      "path": "manifest.json",
+      "sha256": "7b539ed05b96fd5c30bbec5aaa6aa97bde9ad60bfeb604638a9f683751e5fd33"
+    },
+    "editing": {
+      "path": "05_edit/Assembly.blend",
+      "sha256": "81d6dc9d0ceb23ad69432411edd8b8b1f1be3e70100ab6e98a94f82b304ed6dc"
+    },
+    "sound": {
+      "path": "06_audio/Sound.wav",
+      "sha256": "cfbaa59d4de535e15dc8d3081ddc6ae4e9837c68cb4d8fcd159cb6703d0e7caf"
+    },
+    "audio_source": {
+      "path": "06_audio/sonic.py",
+      "sha256": "49853d64e39ff1311d4ff5540faa450df4ba987155ff8bd5b381ef7183b5b322"
+    },
+    "silent_master": {
+      "path": "07_output/Silent.mp4",
+      "sha256": "81588e13fc59fc88060dd1431ac1c0cb21379fa1cff749dc8f28481d834bab38"
+    },
+    "sound_master": {
+      "path": "07_output/Sound.mp4",
+      "sha256": "4a56fc61c3a6b8a30f851d90d2203aa39ba4c26c7d6787191b853ac72fdac046"
+    },
+    "preview": {
+      "path": "08_preview/Timeline.jpg",
+      "sha256": "6f74aacc0b4dbc7b6dee657874c3e17d5a375bde180f2d57f1e73294bd93f430"
+    }
+  }
+}

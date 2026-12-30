@@ -1,3 +1,5 @@
+**#5466 · [从此处核对 V2 的清单、权属、逐镜预览与复验数据](evidence-v2/README.md)**　[直接看时间线](https://github.com/hjh006/pulse-prism-5466/releases/download/v2.0.0/Pulse-Prism-5466-V2-Timeline.jpg)。请以 V2 发行附件为准，旧版文件保留供回溯。
+
 # Pulse-Prism V2 · 最新交付版本（#5466）
 
 **请以 [V2 正式发布及完整下载](https://github.com/hjh006/pulse-prism-5466/releases/tag/v2.0.0) 为准。** 20 个独立资产已逐一与本地核对字节数及 SHA256；完整 336 帧与 397 个包内文件校验通过。

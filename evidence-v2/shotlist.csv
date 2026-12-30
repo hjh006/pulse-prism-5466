@@ -1,0 +1,4 @@
+shot,first,last_inclusive,duration_s,action,camera,render,review,rerender_frames
+S01,1,96,4.0,S01 从表壳外缘掠过，依次展现表镜、侧边按钮和壳体之间的接缝。,Orbit,04_render/S01/F_####.png,08_preview/S01/Preview.mp4,1 48 96
+S02,97,216,5.0,S02 靠近表盘与表带连接处，突出磨砂金属、屏幕图形与腕带细纹的差别。,Orbit.001,04_render/S02/F_####.png,08_preview/S02/Preview.mp4,97 156 216
+S03,217,336,5.0,S03 沿背部传感器窗口移向折叠表扣，随后转回整表定场。,Orbit.002,04_render/S03/F_####.png,08_preview/S03/Preview.mp4,217 276 336
